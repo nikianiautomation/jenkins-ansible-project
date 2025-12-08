@@ -1,6 +1,6 @@
 ---
 - name: Pull image and run container on slave nodes
-  hosts: slaves
+  hosts: ansible_all
   become: true
   vars:
     docker_image_name: "nikithalokesh/nikithademo"
